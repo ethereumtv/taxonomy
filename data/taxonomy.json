@@ -1,12 +1,12 @@
 {
   "version": "v14",
-  "data_updated_at": "2026-10-16T08:11:28.611049+00:00",
+  "data_updated_at": "2026-12-27T17:46:25.512813+00:00",
   "license": "CC-BY-4.0",
   "source": "https://github.com/ethereumtv/taxonomy",
   "counts": {
     "topics": 20,
-    "subtopics": 109,
-    "shared_subtopics": 14
+    "subtopics": 112,
+    "shared_subtopics": 16
   },
   "notes": "One node per topic or subtopic. parent is null for the 20 top-level topics. A shared subtopic appears once, under its home parent (which owns the canonical URL), and surfaces_in names the one other topic it also appears under. url is the canonical page on ethereumtv.co; when you use this taxonomy elsewhere, linking these urls is the attribution we ask for.",
   "nodes": [
@@ -118,6 +118,17 @@
       "url": "https://ethereumtv.co/topics/protocol/account-abstraction",
       "description": "Smart contract accounts, the standards bringing them to every address, and the passkeys, gas sponsorship, and session keys they enable.",
       "sort_order": 9,
+      "color": null
+    },
+    {
+      "id": "14e307dc-c0b5-46bc-ba26-442a4064b4d1",
+      "slug": "consensus",
+      "name": "Consensus",
+      "parent": "protocol",
+      "surfaces_in": null,
+      "url": "https://ethereumtv.co/topics/protocol/consensus",
+      "description": "How a network agrees on one chain: proof of stake and proof of work, fork choice, finality, and tolerance of faulty nodes.",
+      "sort_order": 10,
       "color": null
     },
     {
