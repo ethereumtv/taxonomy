@@ -42,6 +42,16 @@
     { "alias": "Market Outlook", "target": "macro" },
     { "alias": "Venture Capital", "target": "investing" },
     { "alias": "VC", "target": "investing" },
-    { "alias": "Crypto Funds", "target": "investing" }
+    { "alias": "Crypto Funds", "target": "investing" },
+    { "alias": "BFT", "target": "consensus" },
+    { "alias": "Casper", "target": "consensus" },
+    { "alias": "Gasper", "target": "consensus" },
+    { "alias": "Finality", "target": "consensus" },
+    { "alias": "Fork Choice", "target": "consensus" },
+    { "alias": "PoS", "target": "consensus" },
+    { "alias": "PoW", "target": "consensus" },
+    { "alias": "Proof of Stake", "target": "consensus" },
+    { "alias": "Proof of Work", "target": "consensus" },
+    { "alias": "Mining", "target": "consensus" }
   ]
 }

@@ -1,6 +1,6 @@
 # The Ethereum TV taxonomy
 
-A content map for a decade of Ethereum: **20 topics, 109 subtopics, and the reasoning behind every one of them.**
+A content map for a decade of Ethereum: **20 topics, 112 subtopics, and the reasoning behind every one of them.**
 
 [Ethereum TV](https://ethereumtv.co) is a searchable archive and TV experience for Ethereum conference talks: protocol deep-dives, interviews, workshops, panels, roughly ten years of recordings heading toward 10,000+ videos. Every one of those talks needs a shelf, and this repository is the shelving system. It is the second piece of Ethereum TV we have open sourced, after the [recommendation algorithm](https://github.com/ethereumtv/algorithm).
 
@@ -14,7 +14,7 @@ We are publishing it because a shared way to categorize Ethereum content is usef
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/taxonomy-map-readme.png">
-  <img alt="The full Ethereum TV taxonomy: 20 topic cards with their subtopics as colored pills, as rendered on ethereumtv.co/taxonomy" src="media/taxonomy-map-readme-light.png">
+  <img alt="The full Ethereum TV taxonomy: 20 topic cards with their subtopics as colored pills" src="media/taxonomy-map-readme-light.png">
 </picture>
 
 ## The shape of the map
@@ -33,7 +33,7 @@ The standing rule during design was a single test, applied to every subtopic:
 
 > Would a viewer actually filter by this, or does the parent topic alone already tell them what they need?
 
-Anything that existed only to make a topic look complete was cut. Anything that needed a written rule to distinguish it from its neighbor was merged with that neighbor. The internal draft that preceded this release had 183 subtopics; the published map has 109. A topic with three subtopics is fine: nobody has to pad a category to make it look serious.
+Anything that existed only to make a topic look complete was cut. Anything that needed a written rule to distinguish it from its neighbor was merged with that neighbor. The internal draft that preceded the first release had 183 subtopics; the published map has 112. A topic with three subtopics is fine: nobody has to pad a category to make it look serious.
 
 Two hard rules survived every revision. First, **no company names, project names, or token tickers in any name or definition**: projects rise and fall, and the map must not go stale with them. Specific projects belong in video titles, descriptions, and tags, and in [aliases](#aliases-the-vocabulary-the-names-avoid). Second, **every subtopic gets a definition**: one sentence, present tense, no jargon left undefined.
 
@@ -66,6 +66,7 @@ The whole taxonomy, every name linked to its live page on Ethereum TV. This sect
 - **[Issuance & Burn](https://ethereumtv.co/topics/protocol/issuance)** `/topics/protocol/issuance`: Where ETH comes from and where it goes: issuance policy, the burn, net supply, and the monetary debate.
 - **[Clients & Nodes](https://ethereumtv.co/topics/protocol/clients)** ⇄ Developers `/topics/protocol/clients`: Client implementations and running them: why diversity protects the network, and how to operate a node or reach one through a provider.
 - **[Account Abstraction](https://ethereumtv.co/topics/protocol/account-abstraction)** ⇄ Wallets `/topics/protocol/account-abstraction`: Smart contract accounts, the standards bringing them to every address, and the passkeys, gas sponsorship, and session keys they enable.
+- **[Consensus](https://ethereumtv.co/topics/protocol/consensus)** `/topics/protocol/consensus`: How a network agrees on one chain: proof of stake and proof of work, fork choice, finality, and tolerance of faulty nodes.
 - **[Post-Quantum](https://ethereumtv.co/topics/security/post-quantum)** ⇄ *(home: Security)* `/topics/security/post-quantum`: Preparing Ethereum and its applications for quantum attacks: migration paths and quantum-resistant schemes.
 
 ### 2. [Layer 2s](https://ethereumtv.co/topics/layer-2) `/topics/layer-2`
@@ -318,11 +319,11 @@ Before freezing the taxonomy we ran a verification pass against the outside worl
 }
 ```
 
-`parent` is `null` for the 20 top-level topics. `surfaces_in` is non-null on exactly 14 subtopics. `sort_order` is the curated display order within a parent (nav order for topics). `id` is a stable UUID from the production database. `color` is the topic's display color on Ethereum TV; subtopics inherit their parent's. The CSV carries the same fields flat.
+`parent` is `null` for the 20 top-level topics. `surfaces_in` is non-null on exactly 16 subtopics. `sort_order` is the curated display order within a parent (nav order for topics). `id` is a stable UUID from the production database. `color` is the topic's display color on Ethereum TV; subtopics inherit their parent's. The CSV carries the same fields flat.
 
 ## Versioning
 
-The production database is the source of truth, and this repo is an export of it: [`scripts/export.mjs`](scripts/export.mjs) regenerates `data/taxonomy.json`, `data/taxonomy.csv`, and `taxonomy.md` from the live table (a maintainer tool; it reads credentials from the environment). Releases are tagged (this is v1.0.0, taxonomy v14 internally), and every change lands in [CHANGELOG.md](CHANGELOG.md). The 20 topics are stable; subtopics evolve slowly and deliberately, and additions have to pass the viewer-filter test like everything else.
+The production database is the source of truth, and this repo is an export of it: [`scripts/export.mjs`](scripts/export.mjs) regenerates `data/taxonomy.json`, `data/taxonomy.csv`, and `taxonomy.md` from the live table (a maintainer tool; it reads credentials from the environment). Releases are tagged (this is v1.2.0, taxonomy v14 internally), and every change lands in [CHANGELOG.md](CHANGELOG.md). The 20 topics are stable; subtopics evolve slowly and deliberately, and additions have to pass the viewer-filter test like everything else.
 
 ## Contributing
 

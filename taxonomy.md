@@ -1,6 +1,6 @@
 # The Ethereum TV taxonomy
 
-20 topics, 111 subtopics, 16 of them shared between two topics. Generated from the live database by `scripts/export.mjs`; edit the database, not this file. A ⇄ marks a shared subtopic: it lives under its home topic (which owns the canonical URL) and also appears under the topic named after the arrow.
+20 topics, 112 subtopics, 16 of them shared between two topics. Generated from the live database by `scripts/export.mjs`; edit the database, not this file. A ⇄ marks a shared subtopic: it lives under its home topic (which owns the canonical URL) and also appears under the topic named after the arrow.
 
 ### 1. [Protocol](https://ethereumtv.co/topics/protocol) `/topics/protocol`
 
@@ -15,6 +15,7 @@
 - **[Issuance & Burn](https://ethereumtv.co/topics/protocol/issuance)** `/topics/protocol/issuance`: Where ETH comes from and where it goes: issuance policy, the burn, net supply, and the monetary debate.
 - **[Clients & Nodes](https://ethereumtv.co/topics/protocol/clients)** ⇄ Developers `/topics/protocol/clients`: Client implementations and running them: why diversity protects the network, and how to operate a node or reach one through a provider.
 - **[Account Abstraction](https://ethereumtv.co/topics/protocol/account-abstraction)** ⇄ Wallets `/topics/protocol/account-abstraction`: Smart contract accounts, the standards bringing them to every address, and the passkeys, gas sponsorship, and session keys they enable.
+- **[Consensus](https://ethereumtv.co/topics/protocol/consensus)** `/topics/protocol/consensus`: How a network agrees on one chain: proof of stake and proof of work, fork choice, finality, and tolerance of faulty nodes.
 - **[Post-Quantum](https://ethereumtv.co/topics/security/post-quantum)** ⇄ *(home: Security)* `/topics/security/post-quantum`: Preparing Ethereum and its applications for quantum attacks: migration paths and quantum-resistant schemes.
 
 ### 2. [Layer 2s](https://ethereumtv.co/topics/layer-2) `/topics/layer-2`

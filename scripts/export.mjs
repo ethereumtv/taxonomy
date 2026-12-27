@@ -65,7 +65,7 @@ const surfacedIn = (slug) =>
 
 // Sanity: the v14 contract.
 const shared = nodes.filter((n) => n.surfaces_in !== null)
-if (topics.length !== 20 || nodes.length - topics.length !== 111 || shared.length !== 16) {
+if (topics.length !== 20 || nodes.length - topics.length !== 112 || shared.length !== 16) {
   throw new Error(
     `unexpected shape: ${topics.length} topics, ${nodes.length - topics.length} subtopics, ${shared.length} shared`,
   )
@@ -81,7 +81,11 @@ const json = {
   data_updated_at: rows.map((r) => r.updated_at).sort().at(-1),
   license: 'CC-BY-4.0',
   source: 'https://github.com/ethereumtv/taxonomy',
-  counts: { topics: 20, subtopics: 109, shared_subtopics: 14 },
+  counts: {
+    topics: topics.length,
+    subtopics: nodes.length - topics.length,
+    shared_subtopics: shared.length,
+  },
   notes:
     'One node per topic or subtopic. parent is null for the 20 top-level topics. A shared subtopic appears once, under its home parent (which owns the canonical URL), and surfaces_in names the one other topic it also appears under. url is the canonical page on ethereumtv.co; when you use this taxonomy elsewhere, linking these urls is the attribution we ask for.',
   nodes: ordered,

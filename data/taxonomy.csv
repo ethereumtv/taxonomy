@@ -9,6 +9,7 @@ gas,Gas & Fees,protocol,,https://ethereumtv.co/topics/protocol/gas,6,,"What it c
 issuance,Issuance & Burn,protocol,,https://ethereumtv.co/topics/protocol/issuance,7,,"Where ETH comes from and where it goes: issuance policy, the burn, net supply, and the monetary debate."
 clients,Clients & Nodes,protocol,developers,https://ethereumtv.co/topics/protocol/clients,8,,"Client implementations and running them: why diversity protects the network, and how to operate a node or reach one through a provider."
 account-abstraction,Account Abstraction,protocol,wallets,https://ethereumtv.co/topics/protocol/account-abstraction,9,,"Smart contract accounts, the standards bringing them to every address, and the passkeys, gas sponsorship, and session keys they enable."
+consensus,Consensus,protocol,,https://ethereumtv.co/topics/protocol/consensus,10,,"How a network agrees on one chain: proof of stake and proof of work, fork choice, finality, and tolerance of faulty nodes."
 layer-2,Layer 2s,,,https://ethereumtv.co/topics/layer-2,2,#ff889e,Rollups and the networks that scale Ethereum beyond the base layer.
 optimistic-rollups,Optimistic Rollups,layer-2,,https://ethereumtv.co/topics/layer-2/optimistic-rollups,1,,Rollups that assume validity and rely on fraud proofs to challenge bad state.
 zk-rollups,ZK Rollups,layer-2,,https://ethereumtv.co/topics/layer-2/zk-rollups,2,,Rollups that prove every state transition correct before it settles.
